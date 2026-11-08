@@ -1,4 +1,4 @@
-# Regulator watch, 1 November 2026
+# Regulator watch, 8 November 2026
 
 Automatic weekly check of official announcements and of the key facts register. To act on it, ask Claude to "process the regulator watch issue": each item is checked against the official source, pages are updated if needed, and the issue is closed with a note of what changed.
 
@@ -6,58 +6,61 @@ Automatic weekly check of official announcements and of the key facts register. 
 
 ### APRA
 
-- [ ] [APRA releases Monthly Authorised Deposit-taking Institution Statistics for September 2026](https://www.apra.gov.au/news-and-publications/apra-releases-monthly-authorised-deposit-taking-institution-statistics-57)  
-  May affect: [/sectors/banking.html](https://hayesskvaril-ctrl.github.io/sectors/banking.html)
-- [ ] [Opening Statement to Senate Economics Legislation Committee – October 2026](https://www.apra.gov.au/news-and-publications/opening-statement-senate-economics-legislation-committee-october-2026)  
+- [ ] [APRA takes action on breach of NOHC authority condition by Macquarie Group](https://www.apra.gov.au/news-and-publications/apra-takes-action-breach-nohc-authority-condition-macquarie-group)  
   No obvious page match
-- [ ] [APRA responds to consultation on amendments to superannuation data collections](https://www.apra.gov.au/news-and-publications/apra-responds-consultation-amendments-superannuation-data-collections)  
-  May affect: [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html), [/risk-management/mapping-critical-operations.html](https://hayesskvaril-ctrl.github.io/risk-management/mapping-critical-operations.html), [/risk-management/operational-risk.html](https://hayesskvaril-ctrl.github.io/risk-management/operational-risk.html), [/risk-management/setting-cps-230-tolerance-levels.html](https://hayesskvaril-ctrl.github.io/risk-management/setting-cps-230-tolerance-levels.html), [/standards/cps-230.html](https://hayesskvaril-ctrl.github.io/standards/cps-230.html)
-- [ ] [Response to consultation on updates to superannuation reporting standards](https://www.apra.gov.au/news-and-publications/response-consultation-updates-superannuation-reporting-standards)  
-  May affect: [/compliance/privacy-law.html](https://hayesskvaril-ctrl.github.io/compliance/privacy-law.html), [/news/2026-10-mid-october-roundup.html](https://hayesskvaril-ctrl.github.io/news/2026-10-mid-october-roundup.html), [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html), [/news/super-fund-valuations-asic-rep-841.html](https://hayesskvaril-ctrl.github.io/news/super-fund-valuations-asic-rep-841.html), [/standards/sps-530.html](https://hayesskvaril-ctrl.github.io/standards/sps-530.html)
+- [ ] [APRA Deputy Chair David Bradbury's remarks to the 2026 ACTU Superannuation Forum, "Safeguarding super in a time of challenge"](https://www.apra.gov.au/news-and-publications/apra-deputy-chair-david-bradburys-remarks-2026-actu-superannuation-forum)  
+  May affect: [/compliance/consumer-protection.html](https://hayesskvaril-ctrl.github.io/compliance/consumer-protection.html), [/compliance/designing-a-compliance-program.html](https://hayesskvaril-ctrl.github.io/compliance/designing-a-compliance-program.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/), [/obligations/banking.html](https://hayesskvaril-ctrl.github.io/obligations/banking.html), [/obligations/credit-and-lending.html](https://hayesskvaril-ctrl.github.io/obligations/credit-and-lending.html)
+- [ ] [APRA Member Suzanne Smith’s remarks to the 2026 ICA conference, "Insurer of the future"](https://www.apra.gov.au/news-and-publications/apra-member-suzanne-smiths-remarks-2026-ica-conference-insurer-future)  
+  No obvious page match
 
 ### ASIC media releases
 
-- [ ] [26-263MR former youpla group ceo bryn jones and director ronald pattenden found to have breached their duties as directors](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-263mr-former-youpla-group-ceo-bryn-jones-and-director-ronald-pattenden-found-to-have-breached-their-duties-as-directors)  
-  May affect: [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html)
-- [ ] [26-262MR ASIC consults on financial resources requirements for market operators](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-262mr-asic-consults-on-financial-resources-requirements-for-market-operators)  
+- [ ] [26-269MR sunshine loans ordered to pay 55 million penalty for charging customers illegal fees](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-269mr-sunshine-loans-ordered-to-pay-55-million-penalty-for-charging-customers-illegal-fees)  
+  May affect: [/compliance/enforcement-and-penalties.html](https://hayesskvaril-ctrl.github.io/compliance/enforcement-and-penalties.html)
+- [ ] [24-074MR court finds sunshine loans charged customers prohibited fees](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-074mr-court-finds-sunshine-loans-charged-customers-prohibited-fees)  
   No obvious page match
-- [ ] [26-263MR ASIC sues falcon capital directors david anderson and simon selimaj alleging first guardian failures](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-263mr-asic-sues-falcon-capital-directors-david-anderson-and-simon-selimaj-alleging-first-guardian-failures)  
-  May affect: [/standards/aps-110-and-aps-210.html](https://hayesskvaril-ctrl.github.io/standards/aps-110-and-aps-210.html), [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html)
-- [ ] [26-261MR ASIC statement prediction markets](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-261mr-asic-statement-prediction-markets)  
+- [ ] [25-046MR full federal court finds in favour of ASIC in two appeals concerning sunshine loans](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-046mr-full-federal-court-finds-in-favour-of-asic-in-two-appeals-concerning-sunshine-loans)  
   No obvious page match
-- [ ] [26-260MR ASIC surveillance shows financial reporting and audit quality continues to fall short](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-260mr-asic-surveillance-shows-financial-reporting-and-audit-quality-continues-to-fall-short)  
+- [ ] [23-259MR ASIC disqualifies philip whiteman from managing corporations for maximum five years after engaging in illegal phoenix activity](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-259mr-asic-disqualifies-philip-whiteman-from-managing-corporations-for-maximum-five-years-after-engaging-in-illegal-phoenix-activity)  
   No obvious page match
-- [ ] [26-052MR high court finds in favour of ASIC on an appeal by sunshine loans](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-052mr-high-court-finds-in-favour-of-asic-on-an-appeal-by-sunshine-loans)  
+- [ ] [25-296MR ASIC sues diversa trustees alleging failures relating to first guardian](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-296mr-asic-sues-diversa-trustees-alleging-failures-relating-to-first-guardian)  
+  May affect: [/compliance/consumer-protection.html](https://hayesskvaril-ctrl.github.io/compliance/consumer-protection.html), [/compliance/designing-a-compliance-program.html](https://hayesskvaril-ctrl.github.io/compliance/designing-a-compliance-program.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/), [/obligations/banking.html](https://hayesskvaril-ctrl.github.io/obligations/banking.html), [/obligations/credit-and-lending.html](https://hayesskvaril-ctrl.github.io/obligations/credit-and-lending.html)
+- [ ] [22-346MR ASIC sues mcpherson s and its former ceo alleging continuous disclosure and directors duties breaches misleading statements](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2022-releases/22-346mr-asic-sues-mcpherson-s-and-its-former-ceo-alleging-continuous-disclosure-and-directors-duties-breaches-misleading-statements)  
+  May affect: [/sectors/listed-companies.html](https://hayesskvaril-ctrl.github.io/sectors/listed-companies.html), [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html)
+- [ ] [26-268MR ASIC issues over 43 million in infringement notices to 22 companies for alleged failure to lodge financial reports](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-268mr-asic-issues-over-43-million-in-infringement-notices-to-22-companies-for-alleged-failure-to-lodge-financial-reports)  
   No obvious page match
-- [ ] [23-204MR ASIC sues etoro in its first design and distribution action to protect consumers from high risk cfd products](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-204mr-asic-sues-etoro-in-its-first-design-and-distribution-action-to-protect-consumers-from-high-risk-cfd-products)  
-  May affect: [/standards/asic-rg-274.html](https://hayesskvaril-ctrl.github.io/standards/asic-rg-274.html)
-- [ ] [25-264MR a roadmap for capital markets to grow our economy](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-264mr-a-roadmap-for-capital-markets-to-grow-our-economy)  
-  May affect: [/standards/aps-110-and-aps-210.html](https://hayesskvaril-ctrl.github.io/standards/aps-110-and-aps-210.html)
-- [ ] [26-259MR palmer leisure coolum pty ltd convicted and fined 10 000 for breaching takeover law](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-259mr-palmer-leisure-coolum-pty-ltd-convicted-and-fined-10-000-for-breaching-takeover-law)  
-  No obvious page match
-- [ ] [26-258MR ASIC review provides insight into insolvent liquidation process and outcomes](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-258mr-asic-review-provides-insight-into-insolvent-liquidation-process-and-outcomes)  
-  No obvious page match
-- [ ] [26-257MR ASIC halts offers in mortgage scheme managed by murdoch clarke mortgage management ltd](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-257mr-asic-halts-offers-in-mortgage-scheme-managed-by-murdoch-clarke-mortgage-management-ltd)  
-  May affect: [/sectors/banking.html](https://hayesskvaril-ctrl.github.io/sectors/banking.html)
-- [ ] [25-277MR ASIC suspends afs licence of surety compliance limited](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-277mr-asic-suspends-afs-licence-of-surety-compliance-limited)  
-  No obvious page match
-- [ ] [22-180MR griffin coal convicted of breaching financial reporting and company officer obligations](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2022-releases/22-180mr-griffin-coal-convicted-of-breaching-financial-reporting-and-company-officer-obligations)  
-  No obvious page match
-- [ ] [17-258MR qbe refunds 159 million in add on insurance premiums](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2017-releases/17-258mr-qbe-refunds-159-million-in-add-on-insurance-premiums)  
-  No obvious page match
-- [ ] [15-366MR asics moneysmart 12 money tips for christmas](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2015-releases/15-366mr-asics-moneysmart-12-money-tips-for-christmas)  
-  No obvious page match
-- [ ] [19-290MR penalty orders re imposed in proceedings against former prime trust directors](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2019-releases/19-290mr-penalty-orders-re-imposed-in-proceedings-against-former-prime-trust-directors)  
+- [ ] [26-267MR federal court upholds 11 million in penalties and disqualification against isignthis and former director and ceo nickolas john karantzis](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-267mr-federal-court-upholds-11-million-in-penalties-and-disqualification-against-isignthis-and-former-director-and-ceo-nickolas-john-karantzis)  
   May affect: [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html), [/compliance/enforcement-and-penalties.html](https://hayesskvaril-ctrl.github.io/compliance/enforcement-and-penalties.html)
-- [ ] [18-377MR high court decision on prime trust directors](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2018-releases/18-377mr-high-court-decision-on-prime-trust-directors)  
+- [ ] [25-158MR ASIC secures million dollar penalties from isignthis and former director and ceo nickolas john karantzis](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-158mr-asic-secures-million-dollar-penalties-from-isignthis-and-former-director-and-ceo-nickolas-john-karantzis)  
+  May affect: [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html), [/compliance/enforcement-and-penalties.html](https://hayesskvaril-ctrl.github.io/compliance/enforcement-and-penalties.html)
+- [ ] [24-132MR court finds isignthis breached disclosure laws and nickolas karantzis breached his directors duties](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-132mr-court-finds-isignthis-breached-disclosure-laws-and-nickolas-karantzis-breached-his-directors-duties)  
   May affect: [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html)
+- [ ] [25-058MR ASIC sues wa gold mining company wiluna mining corporation for continuous disclosure and directors duties breaches](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-058mr-asic-sues-wa-gold-mining-company-wiluna-mining-corporation-for-continuous-disclosure-and-directors-duties-breaches)  
+  May affect: [/sectors/listed-companies.html](https://hayesskvaril-ctrl.github.io/sectors/listed-companies.html), [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html)
+- [ ] [26-266MR cdpp discontinues aiding and abetting charge against clive palmer for plc takeover law breach](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-266mr-cdpp-discontinues-aiding-and-abetting-charge-against-clive-palmer-for-plc-takeover-law-breach)  
+  No obvious page match
+- [ ] [25-317MR ASIC sues bdo audit and its director dean just alleging materially false or misleading audit reports](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-317mr-asic-sues-bdo-audit-and-its-director-dean-just-alleging-materially-false-or-misleading-audit-reports)  
+  May affect: [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html)
+- [ ] [26-137MR wa director trent bowden pleads guilty to over 15 million investor deception](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-137mr-wa-director-trent-bowden-pleads-guilty-to-over-15-million-investor-deception)  
+  May affect: [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html)
+- [ ] [26-265MR ASIC calls out super trustees for blind spots in overseeing member complaints](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-265mr-asic-calls-out-super-trustees-for-blind-spots-in-overseeing-member-complaints)  
+  May affect: [/compliance/consumer-protection.html](https://hayesskvaril-ctrl.github.io/compliance/consumer-protection.html), [/compliance/designing-a-compliance-program.html](https://hayesskvaril-ctrl.github.io/compliance/designing-a-compliance-program.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/), [/obligations/banking.html](https://hayesskvaril-ctrl.github.io/obligations/banking.html), [/obligations/credit-and-lending.html](https://hayesskvaril-ctrl.github.io/obligations/credit-and-lending.html)
+- [ ] [26-264MR former youpla group ceo bryn jones and director ronald pattenden found to have breached their duties as directors](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-264mr-former-youpla-group-ceo-bryn-jones-and-director-ronald-pattenden-found-to-have-breached-their-duties-as-directors)  
+  May affect: [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html)
+
+### Treasury consultations
+
+- [ ] [Consumer Data Right minimum baseline authentication – draft standards](https://treasury.gov.au/consultation/c2026-815783)  
+  May affect: [/foundations/what-is-governance.html](https://hayesskvaril-ctrl.github.io/foundations/what-is-governance.html), [/sectors/superannuation.html](https://hayesskvaril-ctrl.github.io/sectors/superannuation.html), [/standards/cps-220.html](https://hayesskvaril-ctrl.github.io/standards/cps-220.html), [/standards/cps-510-and-cps-520.html](https://hayesskvaril-ctrl.github.io/standards/cps-510-and-cps-520.html), [/standards/sps-521.html](https://hayesskvaril-ctrl.github.io/standards/sps-521.html)
+- [ ] [Consumer Data Right FAPI 2.0 alignment – draft standards](https://treasury.gov.au/consultation/c2026-815797)  
+  May affect: [/foundations/what-is-governance.html](https://hayesskvaril-ctrl.github.io/foundations/what-is-governance.html), [/sectors/superannuation.html](https://hayesskvaril-ctrl.github.io/sectors/superannuation.html), [/standards/cps-220.html](https://hayesskvaril-ctrl.github.io/standards/cps-220.html), [/standards/cps-510-and-cps-520.html](https://hayesskvaril-ctrl.github.io/standards/cps-510-and-cps-520.html), [/standards/sps-521.html](https://hayesskvaril-ctrl.github.io/standards/sps-521.html)
 
 ### Treasury ministers
 
-- [ ] [New inflation figures](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/new-inflation-figures-7)  
+- [ ] [The sixth Strategic Economic Dialogue between the People’s Republic of China and Australia](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/sixth-strategic-economic-dialogue-between-peoples)  
   No obvious page match
-- [ ] [Tax reforms to support innovation and investment](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/tax-reforms-support-innovation-and-investment)  
-  No obvious page match
+- [ ] [Reserve Bank interest rate decision](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/reserve-bank-interest-rate-decision-0)  
+  May affect: [/foundations/what-is-governance.html](https://hayesskvaril-ctrl.github.io/foundations/what-is-governance.html), [/governance/briefing-far.html](https://hayesskvaril-ctrl.github.io/governance/briefing-far.html), [/governance/financial-accountability-regime.html](https://hayesskvaril-ctrl.github.io/governance/financial-accountability-regime.html), [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/)
 
 ## Key facts not found on their official source (0, 0 new this week)
 
@@ -78,10 +81,10 @@ None.
 - ASIC media releases: 200 items from https://www.asic.gov.au/sitemap.xml (feed https://www.asic.gov.au/sitemap.xml: 200); https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/ (links: 0)
 - AUSTRAC: 0 items from https://www.austrac.gov.au/news-and-media (TimeoutError: The read operation timed out); https://www.austrac.gov.au/sitemap.xml (TimeoutError: The read operation timed out)
 - OAIC: 0 items from https://www.oaic.gov.au/news/media-centre (links: 0)
-- ACCC: 0 items from https://www.accc.gov.au/sitemap.xml (403); https://www.accc.gov.au/media-releases (403)
+- ACCC: 0 items from https://www.accc.gov.au/sitemap.xml (404); https://www.accc.gov.au/media-releases (404)
 - Treasury consultations: 10 items from https://treasury.gov.au/consultation (links: 10); https://consult.treasury.gov.au/ (links: 0)
 - Treasury ministers: 42 items from https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases (links: 21); https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases (links: 21)
 - Australian Signals Directorate: 0 items from https://www.cyber.gov.au/about-us/view-all-content/news (TimeoutError: The read operation timed out); https://www.cyber.gov.au/sitemap.xml (TimeoutError: The read operation timed out)
-- Attorney-General's Department consultations: 7 items from https://consultations.ag.gov.au/ (links: 7)
+- Attorney-General's Department consultations: 6 items from https://consultations.ag.gov.au/ (links: 6)
 
 </details>
