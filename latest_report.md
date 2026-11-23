@@ -1,75 +1,70 @@
-# Regulator watch, 16 November 2026
+# Regulator watch, 23 November 2026
 
 Automatic weekly check of official announcements and of the key facts register. To act on it, ask Claude to "process the regulator watch issue": each item is checked against the official source, pages are updated if needed, and the issue is closed with a note of what changed.
 
-## New announcements (26)
+## New announcements (25)
 
 ### APRA
 
-- [ ] [APRA and ASIC release final guidance to streamline FAR reporting](https://www.apra.gov.au/news-and-publications/apra-and-asic-release-final-guidance-streamline-far-reporting)  
-  May affect: [/governance/financial-accountability-regime.html](https://hayesskvaril-ctrl.github.io/governance/financial-accountability-regime.html), [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html), [/foundations/what-is-governance.html](https://hayesskvaril-ctrl.github.io/foundations/what-is-governance.html), [/governance/briefing-far.html](https://hayesskvaril-ctrl.github.io/governance/briefing-far.html), [/governance/reasonable-steps-and-consequence-management.html](https://hayesskvaril-ctrl.github.io/governance/reasonable-steps-and-consequence-management.html)
-- [ ] [APRA's System Risk Outlook - November 2026](https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026)  
+- [ ] [Diversa pays $1 million penalty under infringement notice issued by APRA](https://www.apra.gov.au/news-and-publications/diversa-pays-1-million-penalty-under-infringement-notice-issued-apra)  
+  May affect: [/compliance/enforcement-and-penalties.html](https://hayesskvaril-ctrl.github.io/compliance/enforcement-and-penalties.html)
+- [ ] [APRA Deputy Chair Therese McCarthy Hockey’s remarks to CISI’s The Regulators](https://www.apra.gov.au/news-and-publications/apra-deputy-chair-therese-mccarthy-hockeys-remarks-cisis-regulators)  
   No obvious page match
-- [ ] [APRA’s latest System Risk Outlook warns of rising threats to financial stability](https://www.apra.gov.au/news-and-publications/apras-latest-system-risk-outlook-warns-rising-threats-financial-stability)  
+- [ ] [APRA publishes Deputy Chair Therese McCarthy Hockey’s remarks to CISI’s The Regulators](https://www.apra.gov.au/news-and-publications/apra-publishes-deputy-chair-therese-mccarthy-hockeys-remarks-cisis-regulators)  
   No obvious page match
-- [ ] [Finalising the new licensing framework for Authorised Deposit-taking Institutions](https://www.apra.gov.au/news-and-publications/finalising-new-licensing-framework-authorised-deposit-taking-institutions)  
-  May affect: [/sectors/banking.html](https://hayesskvaril-ctrl.github.io/sectors/banking.html)
-- [ ] [APRA finalises simpler, faster, and more transparent bank licensing framework](https://www.apra.gov.au/news-and-publications/apra-finalises-simpler-faster-and-more-transparent-bank-licensing-framework)  
-  May affect: [/foundations/what-is-governance.html](https://hayesskvaril-ctrl.github.io/foundations/what-is-governance.html), [/governance/briefing-far.html](https://hayesskvaril-ctrl.github.io/governance/briefing-far.html), [/governance/financial-accountability-regime.html](https://hayesskvaril-ctrl.github.io/governance/financial-accountability-regime.html), [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/)
+- [ ] [APRA releases final reporting standards for the Government’s Retirement Reporting Framework](https://www.apra.gov.au/news-and-publications/apra-releases-final-reporting-standards-governments-retirement-reporting)  
+  No obvious page match
+- [ ] [Retirement Reporting Framework: Response to final consultation and release of final reporting standards and supporting guidance](https://www.apra.gov.au/news-and-publications/retirement-reporting-framework-response-final-consultation-and-release-final)  
+  May affect: [/compliance/privacy-law.html](https://hayesskvaril-ctrl.github.io/compliance/privacy-law.html), [/news/2026-10-mid-october-roundup.html](https://hayesskvaril-ctrl.github.io/news/2026-10-mid-october-roundup.html), [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html), [/news/super-fund-valuations-asic-rep-841.html](https://hayesskvaril-ctrl.github.io/news/super-fund-valuations-asic-rep-841.html), [/standards/sps-530.html](https://hayesskvaril-ctrl.github.io/standards/sps-530.html)
+- [ ] [Finalising minor prudential and reporting framework updates for ADIs, insurers and registrable superannuation entity licensees](https://www.apra.gov.au/news-and-publications/finalising-minor-prudential-and-reporting-framework-updates-adis-insurers-and)  
+  May affect: [/compliance/consumer-protection.html](https://hayesskvaril-ctrl.github.io/compliance/consumer-protection.html), [/compliance/designing-a-compliance-program.html](https://hayesskvaril-ctrl.github.io/compliance/designing-a-compliance-program.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/), [/obligations/banking.html](https://hayesskvaril-ctrl.github.io/obligations/banking.html), [/obligations/credit-and-lending.html](https://hayesskvaril-ctrl.github.io/obligations/credit-and-lending.html)
+- [ ] [APRA releases response to minor framework updates for ADIs, insurers and RSE licensees - November 2026](https://www.apra.gov.au/news-and-publications/apra-releases-response-minor-framework-updates-november-2026)  
+  No obvious page match
 
 ### ASIC media releases
 
-- [ ] [16-147MR ASIC accepts enforceable undertaking from victorian financial adviser to withdraw from financial services for three years](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2016-releases/16-147mr-asic-accepts-enforceable-undertaking-from-victorian-financial-adviser-to-withdraw-from-financial-services-for-three-years)  
-  May affect: [/sectors/financial-advice-licensees.html](https://hayesskvaril-ctrl.github.io/sectors/financial-advice-licensees.html)
-- [ ] [26-281MR ASIC and APRA release final guidance to streamline FAR reporting](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-281mr-asic-and-apra-release-final-guidance-to-streamline-far-reporting)  
-  May affect: [/governance/financial-accountability-regime.html](https://hayesskvaril-ctrl.github.io/governance/financial-accountability-regime.html), [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html), [/foundations/what-is-governance.html](https://hayesskvaril-ctrl.github.io/foundations/what-is-governance.html), [/governance/briefing-far.html](https://hayesskvaril-ctrl.github.io/governance/briefing-far.html), [/governance/reasonable-steps-and-consequence-management.html](https://hayesskvaril-ctrl.github.io/governance/reasonable-steps-and-consequence-management.html)
-- [ ] [26-280MR ASIC delivers greater flexibility for companies planning to ipo](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-280mr-asic-delivers-greater-flexibility-for-companies-planning-to-ipo)  
+- [ ] [26-289MR liquidator blair alexander pleash reprimanded and registration conditions imposed](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-289mr-liquidator-blair-alexander-pleash-reprimanded-and-registration-conditions-imposed)  
   No obvious page match
-- [ ] [26-279MR ASIC sues commonwealth bank alleging tens of thousands of business customers overcharged fees](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-279mr-asic-sues-commonwealth-bank-alleging-tens-of-thousands-of-business-customers-overcharged-fees)  
-  May affect: [/foundations/what-is-governance.html](https://hayesskvaril-ctrl.github.io/foundations/what-is-governance.html), [/governance/briefing-far.html](https://hayesskvaril-ctrl.github.io/governance/briefing-far.html), [/governance/financial-accountability-regime.html](https://hayesskvaril-ctrl.github.io/governance/financial-accountability-regime.html), [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/)
-- [ ] [26-278MR former youpla group executives jonathan law michael wilson and geoffrey clayton found to have breached their directors duties](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-278mr-former-youpla-group-executives-jonathan-law-michael-wilson-and-geoffrey-clayton-found-to-have-breached-their-directors-duties)  
-  May affect: [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html)
-- [ ] [25-279MR ASIC suspends afsl of centurion capital limited](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-279mr-asic-suspends-afsl-of-centurion-capital-limited)  
+- [ ] [26-045MR remedy housing officers sentenced for dishonesty offences](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-045mr-remedy-housing-officers-sentenced-for-dishonesty-offences)  
+  No obvious page match
+- [ ] [26-288MR ASIC warns consumers about online platform qufc exchange](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-288mr-asic-warns-consumers-about-online-platform-qufc-exchange)  
+  May affect: [/case-studies/shield-and-first-guardian.html](https://hayesskvaril-ctrl.github.io/case-studies/shield-and-first-guardian.html), [/standards/sps-530.html](https://hayesskvaril-ctrl.github.io/standards/sps-530.html)
+- [ ] [26-287MR ASIC suspends afs licence of kimber capital pty ltd for 6 months](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-287mr-asic-suspends-afs-licence-of-kimber-capital-pty-ltd-for-6-months)  
   May affect: [/standards/aps-110-and-aps-210.html](https://hayesskvaril-ctrl.github.io/standards/aps-110-and-aps-210.html)
-- [ ] [26-274MR ASIC forms markets expert advisory group to strengthen australia s market resilience and competitiveness](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-274mr-asic-forms-markets-expert-advisory-group-to-strengthen-australia-s-market-resilience-and-competitiveness)  
+- [ ] [26-286MR ASIC to target cost of living and tech related consumer harm in 2027](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-286mr-asic-to-target-cost-of-living-and-tech-related-consumer-harm-in-2027)  
   No obvious page match
-- [ ] [26-277MR ASIC review highlights how small business restructuring can help businesses experiencing financial difficulty](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-277mr-asic-review-highlights-how-small-business-restructuring-can-help-businesses-experiencing-financial-difficulty)  
-  May affect: [/compliance/privacy-law.html](https://hayesskvaril-ctrl.github.io/compliance/privacy-law.html), [/foundations/regulatory-landscape.html](https://hayesskvaril-ctrl.github.io/foundations/regulatory-landscape.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/), [/obligations/banking.html](https://hayesskvaril-ctrl.github.io/obligations/banking.html), [/obligations/credit-and-lending.html](https://hayesskvaril-ctrl.github.io/obligations/credit-and-lending.html)
-- [ ] [26-276MR ASIC warns australians may be missing out on savings interest](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-276mr-asic-warns-australians-may-be-missing-out-on-savings-interest)  
+- [ ] [26-284MR federal court orders penalties of 675 million for unlicensed car loans and unlawful interest](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-284mr-federal-court-orders-penalties-of-675-million-for-unlicensed-car-loans-and-unlawful-interest)  
+  May affect: [/compliance/enforcement-and-penalties.html](https://hayesskvaril-ctrl.github.io/compliance/enforcement-and-penalties.html)
+- [ ] [26-285MR ASIC permanently bans jailed fraudster anthony torre from financial services and credit](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-285mr-asic-permanently-bans-jailed-fraudster-anthony-torre-from-financial-services-and-credit)  
+  May affect: [/risk-management/fraud-risk.html](https://hayesskvaril-ctrl.github.io/risk-management/fraud-risk.html)
+- [ ] [26-119MR asx admits misleading conduct relating to chess replacement project](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-119mr-asx-admits-misleading-conduct-relating-to-chess-replacement-project)  
   No obvious page match
-- [ ] [26-275MR macquarie admits failures over savings account welcome rate offer](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-275mr-macquarie-admits-failures-over-savings-account-welcome-rate-offer)  
-  No obvious page match
-- [ ] [25-085MR ASIC acts on concerns kalkine pty limited offered unlicensed advice](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-085mr-asic-acts-on-concerns-kalkine-pty-limited-offered-unlicensed-advice)  
-  May affect: [/compliance/financial-advice-regulation.html](https://hayesskvaril-ctrl.github.io/compliance/financial-advice-regulation.html), [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html), [/sectors/financial-advice-licensees.html](https://hayesskvaril-ctrl.github.io/sectors/financial-advice-licensees.html), [/sectors/managed-investment-schemes.html](https://hayesskvaril-ctrl.github.io/sectors/managed-investment-schemes.html)
-- [ ] [26-273MR ASIC finds private credit practices continue to leave investors in the dark](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-273mr-asic-finds-private-credit-practices-continue-to-leave-investors-in-the-dark)  
-  May affect: [/sectors/managed-investment-schemes.html](https://hayesskvaril-ctrl.github.io/sectors/managed-investment-schemes.html)
-- [ ] [26-272MR queenslander dat dean nguyen first person charged with failing to comply with an ASIC order for the return of company property](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-272mr-queenslander-dat-dean-nguyen-first-person-charged-with-failing-to-comply-with-an-asic-order-for-the-return-of-company-property)  
-  No obvious page match
-- [ ] [24-234MR ASIC alleges qbe misled customers over pricing discounts](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-234mr-asic-alleges-qbe-misled-customers-over-pricing-discounts)  
-  No obvious page match
-- [ ] [26-271MR ASIC issues interim stop orders against two angas securities funds over pds and bathla disclosure concerns](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-271mr-asic-issues-interim-stop-orders-against-two-angas-securities-funds-over-pds-and-bathla-disclosure-concerns)  
-  May affect: [/standards/asic-rg-274.html](https://hayesskvaril-ctrl.github.io/standards/asic-rg-274.html)
-- [ ] [26-270MR ASIC s final warning to licensees using lead generators may put your licence at risk](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-270mr-asic-s-final-warning-to-licensees-using-lead-generators-may-put-your-licence-at-risk)  
-  No obvious page match
+- [ ] [26-283MR ASIC bans former isg financial services limited director benjamin godfrey from managing corporations for 5 years](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-283mr-asic-bans-former-isg-financial-services-limited-director-benjamin-godfrey-from-managing-corporations-for-5-years)  
+  May affect: [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html)
+- [ ] [26-282MR full federal court dismisses ASIC appeal against former freedom insurance director](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-282mr-full-federal-court-dismisses-asic-appeal-against-former-freedom-insurance-director)  
+  May affect: [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html)
 
 ### Treasury consultations
 
-- [ ] [Global and domestic minimum tax – amending legislation tranche 4](https://treasury.gov.au/consultation/c2026-821082)  
-  May affect: [/compliance/privacy-law.html](https://hayesskvaril-ctrl.github.io/compliance/privacy-law.html), [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html)
+- [ ] [Enhancing innovative income stream regulations](https://treasury.gov.au/consultation/c2026-785923)  
+  No obvious page match
+- [ ] [Consumer Data Right NPP service values alignment – draft standards](https://treasury.gov.au/consultation/c2026-820940)  
+  May affect: [/foundations/what-is-governance.html](https://hayesskvaril-ctrl.github.io/foundations/what-is-governance.html), [/sectors/superannuation.html](https://hayesskvaril-ctrl.github.io/sectors/superannuation.html), [/standards/cps-220.html](https://hayesskvaril-ctrl.github.io/standards/cps-220.html), [/standards/cps-510-and-cps-520.html](https://hayesskvaril-ctrl.github.io/standards/cps-510-and-cps-520.html), [/standards/sps-521.html](https://hayesskvaril-ctrl.github.io/standards/sps-521.html)
 
 ### Treasury ministers
 
-- [ ] [Foreign Investment Review Board appointments](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/foreign-investment-review-board-appointments)  
+- [ ] [Wage growth picks up](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/wage-growth-picks)  
   No obvious page match
-- [ ] [World-leading tax transparency puts multinational profits in the spotlight](https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases/world-leading-tax-transparency-puts-multinational)  
+- [ ] [Strengthening the annual superannuation performance test](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/strengthening-annual-superannuation-performance-test-0)  
+  May affect: [/sectors/superannuation.html](https://hayesskvaril-ctrl.github.io/sectors/superannuation.html), [/compliance/consumer-protection.html](https://hayesskvaril-ctrl.github.io/compliance/consumer-protection.html), [/compliance/designing-a-compliance-program.html](https://hayesskvaril-ctrl.github.io/compliance/designing-a-compliance-program.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/), [/obligations/banking.html](https://hayesskvaril-ctrl.github.io/obligations/banking.html)
+- [ ] [Australia hosts major UK pension funds to boost investment and cooperation](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/australia-hosts-major-uk-pension-funds-boost-investment)  
   No obvious page match
-- [ ] [Non-bank lenders begin sharing in the Consumer Data Right](https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases/non-bank-lenders-begin-sharing-consumer-data-right)  
-  May affect: [/foundations/what-is-governance.html](https://hayesskvaril-ctrl.github.io/foundations/what-is-governance.html), [/governance/briefing-far.html](https://hayesskvaril-ctrl.github.io/governance/briefing-far.html), [/governance/financial-accountability-regime.html](https://hayesskvaril-ctrl.github.io/governance/financial-accountability-regime.html), [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/)
-
-### Attorney-General's Department consultations
-
-- [ ] [Exposure draft: Remake of the National Security Information (Criminal and Civil Proceedings) Regulation](https://consultations.ag.gov.au/national-security/rnsir/)  
-  May affect: [/foundations/what-is-governance.html](https://hayesskvaril-ctrl.github.io/foundations/what-is-governance.html), [/sectors/superannuation.html](https://hayesskvaril-ctrl.github.io/sectors/superannuation.html), [/standards/cps-220.html](https://hayesskvaril-ctrl.github.io/standards/cps-220.html), [/standards/cps-510-and-cps-520.html](https://hayesskvaril-ctrl.github.io/standards/cps-510-and-cps-520.html), [/standards/sps-521.html](https://hayesskvaril-ctrl.github.io/standards/sps-521.html)
+- [ ] [New crisis housing for young mothers in Brisbane](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/new-crisis-housing-young-mothers-brisbane)  
+  No obvious page match
+- [ ] [Consultation on enhancements to innovative income stream regulations](https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases/consultation-enhancements-innovative-income-stream)  
+  May affect: [/compliance/privacy-law.html](https://hayesskvaril-ctrl.github.io/compliance/privacy-law.html), [/news/2026-10-mid-october-roundup.html](https://hayesskvaril-ctrl.github.io/news/2026-10-mid-october-roundup.html), [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html), [/news/super-fund-valuations-asic-rep-841.html](https://hayesskvaril-ctrl.github.io/news/super-fund-valuations-asic-rep-841.html), [/standards/sps-530.html](https://hayesskvaril-ctrl.github.io/standards/sps-530.html)
+- [ ] [Strengthening the annual superannuation performance test](https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases/strengthening-annual-superannuation-performance-test-0)  
+  May affect: [/sectors/superannuation.html](https://hayesskvaril-ctrl.github.io/sectors/superannuation.html), [/compliance/consumer-protection.html](https://hayesskvaril-ctrl.github.io/compliance/consumer-protection.html), [/compliance/designing-a-compliance-program.html](https://hayesskvaril-ctrl.github.io/compliance/designing-a-compliance-program.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/), [/obligations/banking.html](https://hayesskvaril-ctrl.github.io/obligations/banking.html)
 
 ## Key facts not found on their official source (0, 0 new this week)
 
