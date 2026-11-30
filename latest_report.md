@@ -1,70 +1,68 @@
-# Regulator watch, 23 November 2026
+# Regulator watch, 30 November 2026
 
 Automatic weekly check of official announcements and of the key facts register. To act on it, ask Claude to "process the regulator watch issue": each item is checked against the official source, pages are updated if needed, and the issue is closed with a note of what changed.
 
-## New announcements (25)
+## New announcements (24)
 
 ### APRA
 
-- [ ] [Diversa pays $1 million penalty under infringement notice issued by APRA](https://www.apra.gov.au/news-and-publications/diversa-pays-1-million-penalty-under-infringement-notice-issued-apra)  
-  May affect: [/compliance/enforcement-and-penalties.html](https://hayesskvaril-ctrl.github.io/compliance/enforcement-and-penalties.html)
-- [ ] [APRA Deputy Chair Therese McCarthy Hockey’s remarks to CISI’s The Regulators](https://www.apra.gov.au/news-and-publications/apra-deputy-chair-therese-mccarthy-hockeys-remarks-cisis-regulators)  
+- [ ] [APRA releases Monthly Authorised Deposit-taking Institution Statistics for October 2026](https://www.apra.gov.au/news-and-publications/apra-releases-monthly-authorised-deposit-taking-institution-statistics-58)  
+  May affect: [/sectors/banking.html](https://hayesskvaril-ctrl.github.io/sectors/banking.html)
+- [ ] [APRA welcomes IMF recognition of the resilience of Australia’s financial system](https://www.apra.gov.au/news-and-publications/apra-welcomes-imf-recognition-resilience-australias-financial-system)  
   No obvious page match
-- [ ] [APRA publishes Deputy Chair Therese McCarthy Hockey’s remarks to CISI’s The Regulators](https://www.apra.gov.au/news-and-publications/apra-publishes-deputy-chair-therese-mccarthy-hockeys-remarks-cisis-regulators)  
+- [ ] [Quarterly private health insurance performance statistics](https://www.apra.gov.au/news-and-publications/quarterly-private-health-insurance-performance-statistics)  
+  May affect: [/sectors/private-health-insurance.html](https://hayesskvaril-ctrl.github.io/sectors/private-health-insurance.html)
+- [ ] [APRA releases quarterly insurance statistics for September 2026](https://www.apra.gov.au/news-and-publications/apra-releases-quarterly-insurance-statistics-september-2026)  
   No obvious page match
-- [ ] [APRA releases final reporting standards for the Government’s Retirement Reporting Framework](https://www.apra.gov.au/news-and-publications/apra-releases-final-reporting-standards-governments-retirement-reporting)  
-  No obvious page match
-- [ ] [Retirement Reporting Framework: Response to final consultation and release of final reporting standards and supporting guidance](https://www.apra.gov.au/news-and-publications/retirement-reporting-framework-response-final-consultation-and-release-final)  
-  May affect: [/compliance/privacy-law.html](https://hayesskvaril-ctrl.github.io/compliance/privacy-law.html), [/news/2026-10-mid-october-roundup.html](https://hayesskvaril-ctrl.github.io/news/2026-10-mid-october-roundup.html), [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html), [/news/super-fund-valuations-asic-rep-841.html](https://hayesskvaril-ctrl.github.io/news/super-fund-valuations-asic-rep-841.html), [/standards/sps-530.html](https://hayesskvaril-ctrl.github.io/standards/sps-530.html)
-- [ ] [Finalising minor prudential and reporting framework updates for ADIs, insurers and registrable superannuation entity licensees](https://www.apra.gov.au/news-and-publications/finalising-minor-prudential-and-reporting-framework-updates-adis-insurers-and)  
+- [ ] [Quarterly life insurance performance statistics](https://www.apra.gov.au/news-and-publications/quarterly-life-insurance-performance-statistics)  
+  May affect: [/sectors/life-insurance.html](https://hayesskvaril-ctrl.github.io/sectors/life-insurance.html)
+- [ ] [Quarterly general insurance performance statistics](https://www.apra.gov.au/news-and-publications/quarterly-general-insurance-performance-statistics)  
+  May affect: [/sectors/general-insurance.html](https://hayesskvaril-ctrl.github.io/sectors/general-insurance.html)
+- [ ] [Quarterly private health insurance statistics](https://www.apra.gov.au/news-and-publications/quarterly-private-health-insurance-statistics)  
+  May affect: [/sectors/private-health-insurance.html](https://hayesskvaril-ctrl.github.io/sectors/private-health-insurance.html)
+- [ ] [APRA releases superannuation statistics for September 2026](https://www.apra.gov.au/news-and-publications/apra-releases-superannuation-statistics-september-2026)  
   May affect: [/compliance/consumer-protection.html](https://hayesskvaril-ctrl.github.io/compliance/consumer-protection.html), [/compliance/designing-a-compliance-program.html](https://hayesskvaril-ctrl.github.io/compliance/designing-a-compliance-program.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/), [/obligations/banking.html](https://hayesskvaril-ctrl.github.io/obligations/banking.html), [/obligations/credit-and-lending.html](https://hayesskvaril-ctrl.github.io/obligations/credit-and-lending.html)
-- [ ] [APRA releases response to minor framework updates for ADIs, insurers and RSE licensees - November 2026](https://www.apra.gov.au/news-and-publications/apra-releases-response-minor-framework-updates-november-2026)  
-  No obvious page match
+- [ ] [Quarterly superannuation statistics](https://www.apra.gov.au/news-and-publications/quarterly-superannuation-statistics)  
+  May affect: [/compliance/consumer-protection.html](https://hayesskvaril-ctrl.github.io/compliance/consumer-protection.html), [/compliance/designing-a-compliance-program.html](https://hayesskvaril-ctrl.github.io/compliance/designing-a-compliance-program.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/), [/obligations/banking.html](https://hayesskvaril-ctrl.github.io/obligations/banking.html), [/obligations/credit-and-lending.html](https://hayesskvaril-ctrl.github.io/obligations/credit-and-lending.html)
 
 ### ASIC media releases
 
-- [ ] [26-289MR liquidator blair alexander pleash reprimanded and registration conditions imposed](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-289mr-liquidator-blair-alexander-pleash-reprimanded-and-registration-conditions-imposed)  
+- [ ] [18-363MR ASIC cancels retail otc derivative issuer berndale capital securities licence and bans former director](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2018-releases/18-363mr-asic-cancels-retail-otc-derivative-issuer-berndale-capital-securities-licence-and-bans-former-director)  
+  May affect: [/standards/aps-110-and-aps-210.html](https://hayesskvaril-ctrl.github.io/standards/aps-110-and-aps-210.html), [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html)
+- [ ] [26-295MR ASIC cancels afs licence of golden layout plus formerly primetime global markets](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-295mr-asic-cancels-afs-licence-of-golden-layout-plus-formerly-primetime-global-markets)  
   No obvious page match
-- [ ] [26-045MR remedy housing officers sentenced for dishonesty offences](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-045mr-remedy-housing-officers-sentenced-for-dishonesty-offences)  
+- [ ] [24-067MR james mawhinney arrested and charged following ASIC criminal investigation](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-067mr-james-mawhinney-arrested-and-charged-following-asic-criminal-investigation)  
   No obvious page match
-- [ ] [26-288MR ASIC warns consumers about online platform qufc exchange](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-288mr-asic-warns-consumers-about-online-platform-qufc-exchange)  
-  May affect: [/case-studies/shield-and-first-guardian.html](https://hayesskvaril-ctrl.github.io/case-studies/shield-and-first-guardian.html), [/standards/sps-530.html](https://hayesskvaril-ctrl.github.io/standards/sps-530.html)
-- [ ] [26-287MR ASIC suspends afs licence of kimber capital pty ltd for 6 months](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-287mr-asic-suspends-afs-licence-of-kimber-capital-pty-ltd-for-6-months)  
-  May affect: [/standards/aps-110-and-aps-210.html](https://hayesskvaril-ctrl.github.io/standards/aps-110-and-aps-210.html)
-- [ ] [26-286MR ASIC to target cost of living and tech related consumer harm in 2027](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-286mr-asic-to-target-cost-of-living-and-tech-related-consumer-harm-in-2027)  
-  No obvious page match
-- [ ] [26-284MR federal court orders penalties of 675 million for unlicensed car loans and unlawful interest](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-284mr-federal-court-orders-penalties-of-675-million-for-unlicensed-car-loans-and-unlawful-interest)  
-  May affect: [/compliance/enforcement-and-penalties.html](https://hayesskvaril-ctrl.github.io/compliance/enforcement-and-penalties.html)
-- [ ] [26-285MR ASIC permanently bans jailed fraudster anthony torre from financial services and credit](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-285mr-asic-permanently-bans-jailed-fraudster-anthony-torre-from-financial-services-and-credit)  
-  May affect: [/risk-management/fraud-risk.html](https://hayesskvaril-ctrl.github.io/risk-management/fraud-risk.html)
-- [ ] [26-119MR asx admits misleading conduct relating to chess replacement project](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-119mr-asx-admits-misleading-conduct-relating-to-chess-replacement-project)  
-  No obvious page match
-- [ ] [26-283MR ASIC bans former isg financial services limited director benjamin godfrey from managing corporations for 5 years](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-283mr-asic-bans-former-isg-financial-services-limited-director-benjamin-godfrey-from-managing-corporations-for-5-years)  
+- [ ] [26-294MR ASIC sues aig over alleged complaints handling failures that left some customers waiting months for answers](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-294mr-asic-sues-aig-over-alleged-complaints-handling-failures-that-left-some-customers-waiting-months-for-answers)  
+  May affect: [/compliance/consumer-protection.html](https://hayesskvaril-ctrl.github.io/compliance/consumer-protection.html), [/compliance/designing-a-compliance-program.html](https://hayesskvaril-ctrl.github.io/compliance/designing-a-compliance-program.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/), [/obligations/banking.html](https://hayesskvaril-ctrl.github.io/obligations/banking.html), [/obligations/credit-and-lending.html](https://hayesskvaril-ctrl.github.io/obligations/credit-and-lending.html)
+- [ ] [26-292MR ASIC complaints probe uncovers potential audit related issues at big four](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-292mr-asic-complaints-probe-uncovers-potential-audit-related-issues-at-big-four)  
+  May affect: [/compliance/consumer-protection.html](https://hayesskvaril-ctrl.github.io/compliance/consumer-protection.html), [/compliance/designing-a-compliance-program.html](https://hayesskvaril-ctrl.github.io/compliance/designing-a-compliance-program.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/), [/obligations/banking.html](https://hayesskvaril-ctrl.github.io/obligations/banking.html), [/obligations/credit-and-lending.html](https://hayesskvaril-ctrl.github.io/obligations/credit-and-lending.html)
+- [ ] [26-291MR berndale director stavro d amore refused leave to appeal jail sentence](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-291mr-berndale-director-stavro-d-amore-refused-leave-to-appeal-jail-sentence)  
   May affect: [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html)
-- [ ] [26-282MR full federal court dismisses ASIC appeal against former freedom insurance director](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-282mr-full-federal-court-dismisses-asic-appeal-against-former-freedom-insurance-director)  
+- [ ] [26-290MR former nsw director philip iacovou charged with dishonestly using his position](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-290mr-former-nsw-director-philip-iacovou-charged-with-dishonestly-using-his-position)  
   May affect: [/governance/directors-duties-case-law.html](https://hayesskvaril-ctrl.github.io/governance/directors-duties-case-law.html)
 
 ### Treasury consultations
 
-- [ ] [Enhancing innovative income stream regulations](https://treasury.gov.au/consultation/c2026-785923)  
+- [ ] [Strengthening the foreign resident CGT regime – legislative instruments](https://treasury.gov.au/consultation/c2026-825256)  
   No obvious page match
-- [ ] [Consumer Data Right NPP service values alignment – draft standards](https://treasury.gov.au/consultation/c2026-820940)  
-  May affect: [/foundations/what-is-governance.html](https://hayesskvaril-ctrl.github.io/foundations/what-is-governance.html), [/sectors/superannuation.html](https://hayesskvaril-ctrl.github.io/sectors/superannuation.html), [/standards/cps-220.html](https://hayesskvaril-ctrl.github.io/standards/cps-220.html), [/standards/cps-510-and-cps-520.html](https://hayesskvaril-ctrl.github.io/standards/cps-510-and-cps-520.html), [/standards/sps-521.html](https://hayesskvaril-ctrl.github.io/standards/sps-521.html)
+- [ ] [First Nations Economic Framework discussion paper](https://treasury.gov.au/consultation/c2026-823422)  
+  No obvious page match
 
 ### Treasury ministers
 
-- [ ] [Wage growth picks up](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/wage-growth-picks)  
+- [ ] [Private investment booming under Labor](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/private-investment-booming-under-labor)  
   No obvious page match
-- [ ] [Strengthening the annual superannuation performance test](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/strengthening-annual-superannuation-performance-test-0)  
-  May affect: [/sectors/superannuation.html](https://hayesskvaril-ctrl.github.io/sectors/superannuation.html), [/compliance/consumer-protection.html](https://hayesskvaril-ctrl.github.io/compliance/consumer-protection.html), [/compliance/designing-a-compliance-program.html](https://hayesskvaril-ctrl.github.io/compliance/designing-a-compliance-program.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/), [/obligations/banking.html](https://hayesskvaril-ctrl.github.io/obligations/banking.html)
-- [ ] [Australia hosts major UK pension funds to boost investment and cooperation](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/australia-hosts-major-uk-pension-funds-boost-investment)  
+- [ ] [Government another step closer to delivering trusts reform](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/government-another-step-closer-delivering-trusts-reform)  
   No obvious page match
-- [ ] [New crisis housing for young mothers in Brisbane](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/new-crisis-housing-young-mothers-brisbane)  
+- [ ] [October inflation figures](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/october-inflation-figures)  
   No obvious page match
-- [ ] [Consultation on enhancements to innovative income stream regulations](https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases/consultation-enhancements-innovative-income-stream)  
-  May affect: [/compliance/privacy-law.html](https://hayesskvaril-ctrl.github.io/compliance/privacy-law.html), [/news/2026-10-mid-october-roundup.html](https://hayesskvaril-ctrl.github.io/news/2026-10-mid-october-roundup.html), [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html), [/news/super-fund-valuations-asic-rep-841.html](https://hayesskvaril-ctrl.github.io/news/super-fund-valuations-asic-rep-841.html), [/standards/sps-530.html](https://hayesskvaril-ctrl.github.io/standards/sps-530.html)
-- [ ] [Strengthening the annual superannuation performance test](https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases/strengthening-annual-superannuation-performance-test-0)  
-  May affect: [/sectors/superannuation.html](https://hayesskvaril-ctrl.github.io/sectors/superannuation.html), [/compliance/consumer-protection.html](https://hayesskvaril-ctrl.github.io/compliance/consumer-protection.html), [/compliance/designing-a-compliance-program.html](https://hayesskvaril-ctrl.github.io/compliance/designing-a-compliance-program.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/), [/obligations/banking.html](https://hayesskvaril-ctrl.github.io/obligations/banking.html)
+- [ ] [Albanese Government lays foundation for potential $44 billion paperless trade economic boost](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/albanese-government-lays-foundation-potential-44-billion)  
+  No obvious page match
+- [ ] [2027–28 Pre‑Budget Submissions](https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases/2027-28-pre-budget-submissions)  
+  May affect: [/news/2026-10-mid-october-roundup.html](https://hayesskvaril-ctrl.github.io/news/2026-10-mid-october-roundup.html), [/news/regulatory-tracker.html](https://hayesskvaril-ctrl.github.io/news/regulatory-tracker.html), [/standards/sps-530.html](https://hayesskvaril-ctrl.github.io/standards/sps-530.html)
+- [ ] [Better support for consumers on superannuation guidance](https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases/better-support-consumers-superannuation-guidance)  
+  May affect: [/compliance/consumer-protection.html](https://hayesskvaril-ctrl.github.io/compliance/consumer-protection.html), [/compliance/designing-a-compliance-program.html](https://hayesskvaril-ctrl.github.io/compliance/designing-a-compliance-program.html), [/obligations/](https://hayesskvaril-ctrl.github.io/obligations/), [/obligations/banking.html](https://hayesskvaril-ctrl.github.io/obligations/banking.html), [/obligations/credit-and-lending.html](https://hayesskvaril-ctrl.github.io/obligations/credit-and-lending.html)
 
 ## Key facts not found on their official source (0, 0 new this week)
 
@@ -90,8 +88,8 @@ None.
 - ASIC media releases: 200 items from https://www.asic.gov.au/sitemap.xml (feed https://www.asic.gov.au/sitemap.xml: 200); https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/ (links: 0)
 - AUSTRAC: 0 items from https://www.austrac.gov.au/news-and-media (TimeoutError: The read operation timed out); https://www.austrac.gov.au/sitemap.xml (TimeoutError: The read operation timed out)
 - OAIC: 0 items from https://www.oaic.gov.au/news/media-centre (403)
-- ACCC: 0 items from https://www.accc.gov.au/sitemap.xml (404); https://www.accc.gov.au/media-releases (404)
-- Treasury consultations: 10 items from https://treasury.gov.au/consultation (links: 10); https://consult.treasury.gov.au/ (links: 0)
+- ACCC: 0 items from https://www.accc.gov.au/sitemap.xml (403); https://www.accc.gov.au/media-releases (403)
+- Treasury consultations: 9 items from https://treasury.gov.au/consultation (links: 9); https://consult.treasury.gov.au/ (links: 0)
 - Treasury ministers: 42 items from https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases (links: 21); https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases (links: 21)
 - Australian Signals Directorate: 0 items from https://www.cyber.gov.au/about-us/view-all-content/news (TimeoutError: The read operation timed out); https://www.cyber.gov.au/sitemap.xml (TimeoutError: The read operation timed out)
 - Attorney-General's Department consultations: 7 items from https://consultations.ag.gov.au/ (links: 7)
